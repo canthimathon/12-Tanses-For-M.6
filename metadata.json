@@ -1,0 +1,7 @@
+{
+  "name": "12 Tanses For M.6",
+  "description": "An interactive mission-based application to master English Tenses with 20 challenging questions per mission across three specific formats: Single Choice, Multiple Choice, and True/False.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
